@@ -1,0 +1,12 @@
+transformers
+datasets
+accelerate
+jiwer
+pandas
+numpy
+librosa
+soundfile
+pydub
+openai-whisper
+torch
+torchaudio

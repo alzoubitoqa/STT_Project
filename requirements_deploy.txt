@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+transformers
+torch
+torchaudio
+librosa
+soundfile
+python-multipart
+numpy
